@@ -1,0 +1,11 @@
+; Court 23 example 2: one home foul and one timeout used.
+LI R3, 1
+LI R5, 7
+ADDI R5, -1
+ST R3, [R0+4]
+ST R5, [R0+5]
+LD R3, [R0+4]
+LD R5, [R0+5]
+OUT R3, 1
+OUT R5, 1
+HALT

@@ -1,0 +1,7 @@
+; Court 23 example 1: home two-pointer plus away three-pointer.
+LI R1, 0
+LI R2, 3
+ADDI R1, 2
+ADD R1, R1, R2
+OUT R1, 0
+HALT

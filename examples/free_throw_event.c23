@@ -1,0 +1,6 @@
+; Court 23 example 3: record one successful free throw in the event log.
+LI R7, 0
+LI R8, 1
+ADD R7, R7, R8
+OUT R7, 1
+HALT
